@@ -1,3 +1,4 @@
+// Sorts the entered numbers and calculates their median.
 #include <stdio.h>
 int main (){
     int n, i, j, temp;

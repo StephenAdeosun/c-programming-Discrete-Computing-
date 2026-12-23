@@ -1,3 +1,4 @@
+// Calculates and prints the factorial of an entered integer.
 #include <iostream>
 using namespace std;
 

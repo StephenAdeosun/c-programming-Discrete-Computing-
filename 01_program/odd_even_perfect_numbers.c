@@ -1,3 +1,4 @@
+// Determines whether an entered integer is even or odd and whether it is perfect.
 # include <stdio.h>
 int main () {
     int num, sum = 0 , i;

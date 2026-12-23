@@ -1,3 +1,4 @@
+// Reverses an entered integer and checks whether it is a palindrome.
 #include<stdio.h>
 int main(){
     int num, original, remainder, reverse = 0;

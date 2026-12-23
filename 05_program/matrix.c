@@ -1,3 +1,4 @@
+// Reads two matrices, displays them, and calculates and displays their product.
 #include<stdio.h>
 int main(){
     int row1,col1,row2,col2;

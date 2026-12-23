@@ -1,3 +1,4 @@
+// Prints the requested number of terms in the Fibonacci sequence.
 #include<stdio.h>
 int main(){
     long long num, a = 0, b = 1, c, i;

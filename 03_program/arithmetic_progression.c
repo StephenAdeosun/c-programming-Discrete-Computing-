@@ -1,3 +1,4 @@
+// Prints an arithmetic progression from the entered first term and difference, then sums its terms.
 #include<stdio.h>
 int main(){
     int a,d,n,i,term,sum=0;

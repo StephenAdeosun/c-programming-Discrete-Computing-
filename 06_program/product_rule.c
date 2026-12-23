@@ -1,3 +1,4 @@
+// Accumulates products of four loop indices and prints the result.
 #include <stdio.h>  //Product Rule
 int main() {
     int i, j, k, n, p

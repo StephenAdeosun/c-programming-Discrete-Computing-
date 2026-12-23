@@ -1,3 +1,4 @@
+// Finds and prints the greatest common divisor of two entered integers using the Euclidean algorithm.
 #include<stdio.h>
 int main (){
     int x,y,r;

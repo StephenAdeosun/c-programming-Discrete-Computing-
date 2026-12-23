@@ -1,3 +1,4 @@
+// Checks whether an entered integer is prime by counting its positive divisors.
 #include<stdio.h>
 int main(){
     int num,i,count=0;

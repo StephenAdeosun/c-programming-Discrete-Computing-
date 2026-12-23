@@ -1,3 +1,4 @@
+// Accumulates i + j + k across three nested loops and prints the result.
 #include <stdio.h>
 int main() {
     int i, j, k, n, sum = 0;

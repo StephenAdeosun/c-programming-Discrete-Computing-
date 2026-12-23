@@ -1,3 +1,4 @@
+// Prints a geometric progression from the entered first term and ratio, then sums its terms.
 #include<stdio.h>
 int main(){
     int a,r,n,i,term,sum=0;

@@ -1,3 +1,4 @@
+// Calculates the double sum of 2*i + 3*j for i = 0..n and j = 0..m.
 #include<stdio.h>
 int main(){
     int n,m,i,j,inner,outer = 0;
